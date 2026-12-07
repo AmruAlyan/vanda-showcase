@@ -1,4 +1,4 @@
-# Vanda: ordering platform for a family bakery
+# Vanda: ordering platform for an online cookie and sweets shop
 
 <p align="center">
   <img src="docs/screenshots/hero.png" alt="vandasweets.com on iPhone: home, box builder, cart and account screens" width="100%">
@@ -13,7 +13,7 @@
 
 ## What it is
 
-[Vanda Cookies & Sweets](https://vandasweets.com) is a family business in Jerusalem that I co-founded with my sister. She runs daily operations; I built the platform the business takes orders through.
+[Vanda Cookies & Sweets](https://vandasweets.com) is an online cookie and sweets shop in Jerusalem that I co-founded with a partner. My partner runs operations; I built the platform the business takes orders through.
 
 vandasweets.com is an Arabic, right-to-left, mobile-first ordering site. Customers build their own cookie boxes piece by piece, check out as guests or with an account, and follow their orders. The owners run everything from an admin dashboard on their phones.
 
